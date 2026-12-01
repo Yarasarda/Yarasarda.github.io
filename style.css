@@ -428,3 +428,6 @@ footer .sig { font: 700 1.3rem/1 var(--f-gothic); color: var(--violet); }
   .throw.t-b { display: none; }
   .closing .throw.t-a { left: 4%; top: .8rem; --size: 2.2rem; }
 }
+
+/* closed-source app: no code link, a status label instead */
+.soon { display: inline-flex; align-items: center; width: fit-content; padding: .6rem 1rem; border: 2px dashed var(--ink); font: 400 .85rem/1 var(--f-sign); letter-spacing: .04em; color: var(--ink); }

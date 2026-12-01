@@ -15,10 +15,10 @@
     planLead: 'Agenda, calendar and to-do in one app. You type a plan as a plain sentence and it lands in the right slot.',
     planBody: 'It pulls dates out of an exam timetable PDF and spreads tasks with a duration and a deadline over your free time. No account, no server, no cloud: everything stays on the phone. Turkish and English.',
     planDates: 'Personal project · 2026',
-    seeCode: 'See the code', sample: 'Real screens · sample data',
-    planAlt1: 'Yazıver app Today screen: classes on an hour timeline, an auto-scheduled thesis session and a run.',
-    planAlt2: 'Yazıver app screen for typing a plan as a plain sentence.',
-    parserBody: 'The brain of Yazıver, an open-source package I published on pub.dev. It pulls date, time, duration, deadline, recurrence and priority out of Turkish and English sentences. No network, no model, no dependencies; fast enough to run on every keystroke, and it fixes typos like "yrın".',
+    appName: 'Wordplan', seeCode: 'See the code', soonPlay: 'Coming soon · Google Play', sample: 'Real screens · sample data',
+    planAlt1: 'Wordplan app Today screen: classes on an hour timeline, an auto-scheduled thesis session and a run.',
+    planAlt2: 'Wordplan app screen for typing a plan as a plain sentence.',
+    parserBody: 'The brain of Wordplan, an open-source package I published on pub.dev. It pulls date, time, duration, deadline, recurrence and priority out of Turkish and English sentences. No network, no model, no dependencies; fast enough to run on every keystroke, and it fixes typos like "yrın".',
     openSource: 'Open source', fromReadme: 'README examples',
     lgDate: 'date', lgTime: 'time', lgDur: 'duration / priority', lgFix: 'corrected',
     moreTitle: 'More work on the wall',
@@ -50,7 +50,7 @@
     toolsLabel: 'Tools I use',
     tKotlin: 'Android apps', tFlutter: 'Android, iOS, web', tRoom: 'Local data, networking', tEsp: 'Embedded, wearables', tFusion: '3D design and printing', tUnity: 'VR, Meta Quest', tLang: 'Other languages', tGit: 'Version control',
     contactTitle: 'Let’s talk', copy: 'Copy', copied: 'Copied to clipboard', copyFail: 'Couldn’t copy; the address is selected, press Ctrl+C',
-    privacy: 'Yazıver privacy policy',
+    privacy: 'Wordplan privacy policy',
   };
   const TR = {};
   document.querySelectorAll('[data-i18n]').forEach((el) => { TR[el.dataset.i18n] = el.textContent; });
