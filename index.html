@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yarasa · Arda Kaan Özsoy</title>
+<meta name="description" content="Arda Kaan Özsoy (Yarasa): Kotlin, Jetpack Compose ve Flutter ile mobil uygulama, ESP32 ve BLE ile giyilebilir donanım geliştiren bilgisayar mühendisliği öğrencisi ve graffiti sanatçısı.">
+<meta name="theme-color" content="#0e0f12">
+<link rel="preload" href="assets/fonts/grenze-gotisch-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="chromeStar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#9aa6b4"/><stop offset=".5" stop-color="#1b2028"/><stop offset=".58" stop-color="#a9b8c8"/><stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#isler" data-i18n="skip">İşlere geç</a>
+
+<div class="lift-zone" id="top">
+  <div class="stage" id="stage">
+    <div class="inside" aria-hidden="true"><div class="bulb"></div></div>
+
+    <header class="shutter">
+      <div class="shutter-inner gutter" data-slats>
+        <div class="topbar">
+          <nav class="stencil" aria-label="Bölümler" data-i18n-aria="navLabel">
+            <a href="#isler" data-i18n="navWork">İşler</a>
+            <a href="#sanat" data-i18n="navArt">Sanat</a>
+            <a href="#hakkimda" data-i18n="navAbout">Hakkımda</a>
+            <a href="#iletisim" data-i18n="navContact">İletişim</a>
+          </nav>
+          <button class="sign" type="button" id="lang" aria-label="Switch to English">
+            <span class="sign-word" data-i18n="sign">AÇIK</span>
+            <span class="sign-langs"><b id="lang-tr">TR</b> · <span id="lang-en">EN</span></span>
+          </button>
+        </div>
+
+        <div class="throw t-a" aria-hidden="true"><b>yrs</b><i>yrs</i></div>
+        <div class="throw t-b" aria-hidden="true"><b>vandal</b><i>vandal</i></div>
+
+        <div class="piece">
+          <h1 class="wordmark"><span class="fill" data-text="Yarasa">Yarasa</span></h1>
+          <div><span class="role" data-i18n="role">Android geliştirici · gömülü sistemler · graffiti</span></div>
+          <div class="paste">
+            <p><strong>Arda Kaan Özsoy.</strong> <span data-i18n="lede">Kotlin, Jetpack Compose ve Flutter ile mobil uygulama, ESP32 ve BLE ile giyilebilir donanım yapıyorum. Geri kalan zamanda duvara harf çiziyorum. Kepengi kaldır, atölyeye gir.</span></p>
+          </div>
+        </div>
+
+        <div class="sticker hello" aria-hidden="true">
+          <div class="face skin"><div class="band"><b>HELLO</b><small>my name is</small></div><span class="name">yrs</span></div>
+          <svg class="peel" viewBox="0 0 30 30"><defs><linearGradient id="peelG" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#bfc4ca"/><stop offset=".55" stop-color="#e4e5e3"/><stop offset="1" stop-color="#f7f6f2"/></linearGradient><filter id="peelS" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="-1.2" dy="-1.2" stdDeviation="1.3" flood-color="#000" flood-opacity=".4"/></filter></defs><path d="M0,30 L30,0 L1,1 Z" fill="url(#peelG)" filter="url(#peelS)"/></svg>
+        </div>
+        <svg class="sticker star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c.9 6 4.6 9.9 11 11-6.4 1.1-10.1 5-11 11-.9-6-4.6-9.9-11-11 6.4-1.1 10.1-5 11-11z"/></svg>
+        <div class="sticker oval oval-holo skin" aria-hidden="true"><span class="ring-line"></span><span class="tag-ink"></span></div>
+        <div class="sticker barcode skin" aria-hidden="true"><i></i>YRS · 2026</div>
+
+        <button class="handle" type="button" id="handle" aria-pressed="false" aria-controls="stage">
+          <svg class="icon"><use href="#i-up"/></svg><span data-i18n="handleOpen">Kepengi aç</span>
+        </button>
+      </div>
+    </header>
+  </div>
+</div>
+
+<main class="workshop">
+  <section id="isler" class="gutter">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="workTitle">İşler</h2>
+        <p data-i18n="workIntro">Bitirme projem, kişisel işlerim ve üniversitedeki araştırma projeleri. Kodu açık olanların bağlantısı var.</p>
+      </div>
+
+      <article class="bill feature">
+        <span class="tape t1"></span><span class="tape t2"></span>
+        <div class="feature-copy">
+          <h3>Yazıver</h3>
+          <p class="lead" data-i18n="planLead">Ajanda, takvim ve yapılacaklar tek uygulamada. Planı düz cümleyle yazıyorsun, takvimdeki yerine düşüyor.</p>
+          <p data-i18n="planBody">Sınav programı PDF'inden tarihleri çekiyor, süresi ve son günü olan işleri boş zamana kendiliğinden yayıyor. Hesap yok, sunucu yok, bulut yok: her şey telefonda kalıyor. Türkçe ve İngilizce.</p>
+          <div class="labels"><span>Flutter</span><span>Android · iOS · Web</span><span>Drift</span><span>TR / EN</span></div>
+          <span class="dates" data-i18n="planDates">Kişisel proje · 2026</span>
+          <a class="go" href="https://github.com/Yarasarda/plan-app" rel="noopener"><span data-i18n="seeCode">Kodu gör</span><svg class="icon"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="phones">
+          <div class="phone"><img src="assets/img/plan-today.webp" width="520" height="1125" alt="Yazıver uygulamasının Bugün ekranı: saat çizelgesinde dersler, otomatik planlanan tez çalışması ve bir koşu." data-i18n-alt="planAlt1" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/plan-composer.webp" width="520" height="1125" alt="Yazıver uygulamasında düz cümleyle plan yazma ekranı." data-i18n-alt="planAlt2" loading="lazy"></div>
+          <span class="sample" data-i18n="sample">Gerçek ekran · örnek veri</span>
+        </div>
+      </article>
+
+      <div class="parser">
+        <article class="bill">
+          <span class="tape"></span>
+          <h3>nl_task_parser</h3>
+          <p data-i18n="parserBody">Yazıver'in beyni, pub.dev'de yayınladığım açık kaynak paket. Türkçe ve İngilizce cümleden tarih, saat, süre, son gün, tekrar ve öncelik çıkarıyor. Ağ yok, model yok, bağımlılık yok; her tuş vuruşunda çalışacak kadar hızlı ve "yrın" gibi yazım hatalarını düzeltiyor.</p>
+          <div class="labels"><span>Dart</span><span data-i18n="openSource">Açık kaynak</span><span>TR / EN</span></div>
+          <div class="go-row">
+            <a class="go" href="https://pub.dev/packages/nl_task_parser" rel="noopener"><span>pub.dev</span><svg class="icon"><use href="#i-out"/></svg></a>
+            <a class="go ghost-ink" href="https://github.com/Yarasarda/nl_task_parser" rel="noopener"><span data-i18n="seeCode">Kodu gör</span><svg class="icon"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+        <div class="console" aria-live="off">
+          <div class="bar"><span>nl_task_parser</span><span data-i18n="fromReadme">README örnekleri</span></div>
+          <div class="in" id="p-in">yarın 15'te diş hekimi 45 dk</div>
+          <div class="out" id="p-out"><b>diş hekimi</b> · Sat 24 Oct 15:00–15:45</div>
+          <div class="legend">
+            <span><i class="sw date"></i><span data-i18n="lgDate">tarih</span></span>
+            <span><i class="sw time"></i><span data-i18n="lgTime">saat</span></span>
+            <span><i class="sw dur"></i><span data-i18n="lgDur">süre / öncelik</span></span>
+            <span><i class="sw fix"></i><span data-i18n="lgFix">düzeltildi</span></span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="more-title" data-i18n="moreTitle">Duvardaki diğer işler</h3>
+      <div class="more">
+        <article class="bill">
+          <span class="tape"></span>
+          <h4>ChainSense</h4>
+          <p data-i18n="csBody">Bitirme projem: sırta takılan, kambur durduğunda telefonu uyaran giyilebilir duruş takipçisi. ESP32-C3 ve MPU6050 eğimi ölçüp BLE ile gönderiyor, 800 mAh pille 15 saatten fazla gidiyor. Android uygulaması Jetpack Compose ve Room ile yazıldı; kutusunu Fusion 360'ta çizip 3B yazıcıda bastım.</p>
+          <div class="labels"><span>ESP32-C3</span><span>BLE</span><span>Kotlin · Compose</span><span>Room</span></div>
+          <span class="dates" data-i18n="csDates">2025 Ekim – 2026 Mayıs · bitirme projesi</span>
+          <a class="go" href="https://github.com/Yarasarda/ChainSense" rel="noopener"><span data-i18n="seeCode">Kodu gör</span><svg class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="bill">
+          <span class="tape"></span>
+          <h4 data-i18n="vrTitle">Afet VR</h4>
+          <p data-i18n="vrBody">Meta Quest için Unity ile deprem hazırlığı ve tahliye eğitimi simülasyonu. Oturumda konum, bakış ve görev sürelerini kaydedip eğitmene ısı haritası raporu çıkarıyor. Proje lideriyim.</p>
+          <div class="labels"><span>Unity</span><span>Meta Quest</span><span>ERÜ LOK-A</span></div>
+          <span class="dates" data-i18n="vrDates">2026 Ocak – devam ediyor</span>
+        </article>
+        <article class="bill">
+          <span class="tape"></span>
+          <h4 data-i18n="dtsTitle">Donanım Takip</h4>
+          <p data-i18n="dtsBody">ERÜ Bilgi İşlem stajımda Flutter ile yazdığım kurumsal donanım takip sistemi: zimmet ve bakım akışları, her cihaz için barkod üretimi, mevcut altyapıyla REST API entegrasyonu.</p>
+          <div class="labels"><span>Flutter</span><span>REST API</span><span data-i18n="barcode">Barkod</span></div>
+          <span class="dates" data-i18n="dtsDates">2026 Temmuz – Ağustos · staj</span>
+        </article>
+        <article class="bill">
+          <span class="tape"></span>
+          <h4 data-i18n="riscTitle">RISC-V mikrodenetleyici</h4>
+          <p data-i18n="riscBody">Teknofest Çip Tasarım için güvenli ve enerji verimli RISC-V mikrodenetleyici modüllerinin tasarımı ve doğrulaması. Verilog ve SystemVerilog ile donanım simülasyonları.</p>
+          <div class="labels"><span>RISC-V</span><span>SystemVerilog</span><span>ERÜ LOK-B</span></div>
+          <span class="dates">2025 Mayıs – 2026 Mayıs</span>
+        </article>
+        <article class="bill">
+          <span class="tape"></span>
+          <h4 data-i18n="aiTitle">Yapay zekâ ön görüşme asistanı</h4>
+          <p data-i18n="aiBody">PDR bölümüyle ortak araştırma: ruh sağlığı uygulamaları için yapay zekâ destekli psikolojik ön görüşme asistanı. Prototipte backend tasarımı ve yapay zekâ entegrasyonu benim işimdi. Ekim 2025'te konuyla ilgili çalıştayda konuşmacıydım.</p>
+          <div class="labels"><span>Backend</span><span data-i18n="aiLabel">Yapay zekâ entegrasyonu</span></div>
+          <span class="dates" data-i18n="aiDates">2025 Nisan – devam ediyor</span>
+        </article>
+        <article class="bill">
+          <span class="tape"></span>
+          <h4 data-i18n="printTitle">3B yazıcı araçları</h4>
+          <p data-i18n="printBody">Bambu Lab yazıcılar için Spoolman köprüsü: üçüncü parti filamentleri otomatik takip ediyor. Yanında AMS yuvalarında kalan filamenti gösteren, platformlar arası bir sistem tepsisi uygulaması.</p>
+          <div class="labels"><span>Python</span><span>Rust</span><span>Spoolman</span></div>
+          <div class="go-row">
+            <a class="go" href="https://github.com/Yarasarda/bambu-spoolman-bridge" rel="noopener"><span>bridge</span><svg class="icon"><use href="#i-out"/></svg></a>
+            <a class="go ghost-ink" href="https://github.com/Yarasarda/filament-tray" rel="noopener"><span>filament-tray</span><svg class="icon"><use href="#i-out"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="sanat" class="gutter">
+    <div class="wrap art">
+      <div class="art-ring" aria-hidden="true">
+        <svg viewBox="0 0 600 600">
+          <defs>
+            <path id="artA" d="M300,300 m-270,0 a270,270 0 1,1 540,0 a270,270 0 1,1 -540,0"/>
+            <path id="artB" d="M300,300 m-205,0 a205,205 0 1,0 410,0 a205,205 0 1,0 -410,0"/>
+            <path id="artC" d="M300,300 m-145,0 a145,145 0 1,1 290,0 a145,145 0 1,1 -290,0"/>
+          </defs>
+          <text font-size="44" fill="#9a6bff"><textPath href="#artA" textLength="1690" lengthAdjust="spacing">yarasa · yrs · yarasa · yrs · yarasa · yrs · yarasa ·</textPath></text>
+          <text font-size="38" fill="#efeae0"><textPath href="#artB" textLength="1285" lengthAdjust="spacing">dış kapının vandalı · dış kapının vandalı ·</textPath></text>
+          <text font-size="32" fill="#ff3d8b"><textPath href="#artC" textLength="905" lengthAdjust="spacing">yrs · yrs · yrs · yrs · yrs · yrs · yrs ·</textPath></text>
+        </svg>
+        <span class="center"><span class="tag-art" aria-hidden="true"><span class="tag-chrome"></span></span></span>
+      </div>
+      <div class="art-copy">
+        <h2 data-i18n="artTitle">Sanat</h2>
+        <p class="bio">Dış kapının vandalı.</p>
+        <p data-i18n="artBody">Calligraffiti ve wildstyle çalışıyorum: harfi bükmek, halka halka dizmek, kromla bitirmek. Tag'im yrs. Bir arayüzde boşluğa, hizaya ve harfe gösterdiğim dikkat buradan geliyor.</p>
+        <a class="go ghost" href="https://www.instagram.com/yarasarda/" rel="noopener"><span data-i18n="artLink">Parçalarım için @yarasarda</span><svg class="icon"><use href="#i-out"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="hakkimda" class="gutter">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="aboutTitle">Hakkımda</h2></div>
+      <div class="about">
+        <div class="about-text">
+          <p data-i18n="about1">Erciyes Üniversitesi'nde son sınıf bilgisayar mühendisliği öğrencisiyim ve ERÜ ArgePark'taki IIoT ve Yapay Zeka Araştırma Grubu'nda araştırmacıyım.</p>
+          <p data-i18n="about2">Donanımla yazılımın buluştuğu yerde çalışmayı seviyorum: sensörden gelen veriyi telefona taşımak, onu anlaşılır bir arayüze çevirmek, kutusunu da kendim basmak. Giyilebilir cihazdan VR simülasyonuna, çip doğrulamasından kurumsal mobil uygulamaya kadar farklı ölçekte işlerde yer aldım.</p>
+          <p data-i18n="about3">İş, staj ya da bir proje fikrin için yazabilirsin.</p>
+          <ol class="log" aria-label="Deneyim" data-i18n-aria="logLabel">
+            <li><span class="when">2026 · <span data-i18n="sum">Yaz</span></span><span><b data-i18n="x1Role">Stajyer mühendis</b> <span data-i18n="x1Org">ERÜ Bilgi İşlem, Mobil Uygulama Birimi</span></span></li>
+            <li><span class="when">2025 · <span data-i18n="sum">Yaz</span></span><span><b data-i18n="x2Role">Stajyer</b> <span data-i18n="x2Org">Mega Bilgisayar · sunucu ve ağ kurulumu</span></span></li>
+            <li><span class="when">2024 –</span><span><b data-i18n="x3Role">Araştırmacı</b> <span data-i18n="x3Org">IIoT ve Yapay Zeka Araştırma Grubu, ERÜ ArgePark</span></span></li>
+            <li><span class="when">2025 –</span><span><b data-i18n="x4Role">Başkan yardımcısı</b> <span>ERÜ Piksel Kulübü</span></span></li>
+            <li><span class="when">2021 – 2027</span><span><b data-i18n="x5Role">Bilgisayar Mühendisliği (İngilizce)</b> <span>Erciyes Üniversitesi</span></span></li>
+          </ol>
+        </div>
+        <ul class="pegboard" aria-label="Kullandığım araçlar" data-i18n-aria="toolsLabel">
+          <li style="--r:-2deg"><b>Kotlin · Compose</b><span data-i18n="tKotlin">Android uygulama</span></li>
+          <li style="--r:1.5deg"><b>Flutter · Dart</b><span data-i18n="tFlutter">Android, iOS, web</span></li>
+          <li style="--r:1deg"><b>Room · Retrofit</b><span data-i18n="tRoom">Yerel veri, ağ</span></li>
+          <li style="--r:-1.5deg"><b>ESP32 · BLE</b><span data-i18n="tEsp">Gömülü, giyilebilir</span></li>
+          <li style="--r:-1deg"><b>Fusion 360</b><span data-i18n="tFusion">3B tasarım ve baskı</span></li>
+          <li style="--r:2deg"><b>Unity</b><span data-i18n="tUnity">VR, Meta Quest</span></li>
+          <li style="--r:1deg"><b>C · C# · Java</b><span data-i18n="tLang">Diğer diller</span></li>
+          <li style="--r:-2deg"><b>Git · GitLab</b><span data-i18n="tGit">Sürüm kontrolü</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="iletisim" class="closing gutter" data-slats>
+    <div class="wrap">
+      <div class="throw t-a" aria-hidden="true"><b>yrs</b><i>yrs</i></div>
+      <div class="sticker oval oval-black skin" aria-hidden="true"><span class="tag-ink"></span></div>
+      <h2><span class="fill" data-i18n="contactTitle">Konuşalım</span></h2>
+      <div class="mail">
+        <span class="mail-addr" id="mail">ozkateca@gmail.com</span>
+        <button class="copy" type="button" id="copy"><svg class="icon"><use href="#i-copy"/></svg><span data-i18n="copy">Kopyala</span></button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+      <div class="links">
+        <a href="https://github.com/Yarasarda" rel="noopener">GitHub · Yarasarda<svg class="icon"><use href="#i-out"/></svg></a>
+        <a href="https://www.linkedin.com/in/yarasa/" rel="noopener">LinkedIn · yarasa<svg class="icon"><use href="#i-out"/></svg></a>
+        <a href="https://www.instagram.com/ardakaan.yrs/" rel="noopener">Instagram · @ardakaan.yrs<svg class="icon"><use href="#i-out"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="gutter">
+  <div class="wrap">
+    <span class="sig">yrs</span>
+    <span>© 2026 Arda Kaan Özsoy · Yarasa</span>
+    <a href="privacy.html" data-i18n="privacy">Yazıver gizlilik politikası</a>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

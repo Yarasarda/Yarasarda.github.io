@@ -1,0 +1,6 @@
+# design working files (impeccable): kept locally, not published
+.impeccable/
+PRODUCT.md
+DESIGN.md
+# provenance sidecars hold local paths
+assets/img/*.json
